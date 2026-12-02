@@ -41,6 +41,14 @@ Saudi Arabia · Building Arabic-first AI tools · Web security & CTF
 - **ثغرات · Thaghrat** (منصة المكافآت السعودية)
 - **FlagYard / طويق · Tuwaiq:** `musaed300`
 
+### 🐞 تقاريري في HackerOne · Bug bounty reports
+
+- **5 تقارير** لبرامج عامة من أغسطس 2026، في الويب وتطبيقات أندرويد والبنية السحابية.
+- **مواضيعها:** الاستحواذ على نطاقات فرعية (Subdomain takeover)، وSSRF، والمصادقة في روابط تطبيق أندرويد (deep links)، ومكوّنات أندرويد المكشوفة (exported activities)، وتسريب ترويسات داخلية.
+- **النتيجة لين الحين:** تقريرين مكررين (Duplicate: أحد سبقني بنفس الثغرة)، و3 Informative. الهدف الجاي أول تقرير مقبول.
+
+5 reports to public programs since Aug 2026 (web, Android, cloud): subdomain takeover, SSRF, Android deep-link auth, exported components, header leakage. So far: 2 duplicates, 3 informative.
+
 ### 🏁 تحديات حليتها · Solved challenges
 
 | التحدي | المنصة | المسار | الصعوبة | النقاط |
