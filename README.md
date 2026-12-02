@@ -55,6 +55,13 @@ Saudi Arabia · Building Arabic-first AI tools · Web security & CTF
 - **التشفير · Crypto:** استرجاع حالة مولّد الأرقام العشوائية MT19937 من مخرجاته، وتحليل RC4.
 - **الهندسة العكسية · Reversing:** فك تغليف البرامج المضغوطة (packed binaries) بمحاكاة المعالج عبر Unicorn، وتحليل منطق التحقق.
 
+### 📜 الشهادات والإنجازات · Certificates & achievements
+
+- **مبادئ التشفير** · Principles of Cryptography: شهادة إتمام من أكاديمية طويق (منصة سطر)، مايو 2026.
+- **Python 101:** شهادة إتمام من أكاديمية طويق (منصة سطر)، مايو 2026.
+- **وسام Python، المستوى الأول:** من تحديات كودرهب في طويق، نوفمبر 2026.
+- [ملفي العام في أكاديمية طويق](https://profile.tuwaiq.edu.sa/musaed300/public/overview)
+
 ### 🔬 المجالات · Focus areas
 
 - **أمن تطبيقات الويب · Web application security:** حقن، وتجاوز التحقق، ومنطق الأعمال، والـ APIs.
